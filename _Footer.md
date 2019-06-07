@@ -1,1 +1,1 @@
-All rights not reserved
+All rights very reserved.
