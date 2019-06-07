@@ -1,1 +1,1 @@
-All rights very reserved.
+All rights very reserved. In fact, it is so reserved there's nothing in here.
